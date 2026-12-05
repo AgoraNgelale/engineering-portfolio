@@ -75,7 +75,7 @@ function ProjectCards({items = projects}) {
         <span className="archive-id" aria-hidden="true">PRJ-{String(index + 1).padStart(3, '0')}</span>
         <h3>{project.slug === 'stock-market-analyzer' ? 'MarketScope' : project.slug === 'automated-gas-sampling' ? 'Automated Gas Sampling' : project.name}</h3>
         {illustrations[project.slug] && <img className="archive-thumbnail" src={illustrations[project.slug]} alt="" loading="lazy"/>}
-        <span className="archive-arrow" aria-hidden="true">↗</span>
+        <span className="archive-arrow" aria-hidden="true">→</span>
       </Link>
     </li>)}
   </ol>;
