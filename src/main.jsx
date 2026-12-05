@@ -9,14 +9,15 @@ const projects=[
   name:'Historical Stock Market Analyzer',
   tag:'Python / Apache Spark / Data Visualization',
   desc:'A PySpark pipeline and interactive dashboard for exploring historical U.S. stock and ETF performance.',
-  overview:'MarketScope is a UCR CS179 team project that uses Apache Spark to turn historical U.S. stock and ETF trading records into ticker-level performance summaries. My work focused on the PySpark stock performance analysis.',
+  overview:'MarketScope is a UCR CS179 team project that uses Apache Spark to turn historical U.S. stock and ETF trading records into ticker-level performance summaries. I worked on the PySpark performance analysis, built the entire MarketScope frontend, and integrated it with the Spark pipeline’s exported results.',
   challenge:'Process millions of daily trading records across thousands of source files and summarize each ticker over its available trading history.',
   approach:[
     'Inspected the source files and prepared a smaller development sample. The Spark loader uses a typed schema and reads the stock and ETF directories once to avoid duplicate inputs.',
     'Grouped records by ticker and asset type with PySpark to calculate price change from the first to last observed close, price ranges, average daily volume, and trading record counts.',
-    'Exported the summaries to CSV and Parquet. The MarketScope dashboard uses the CSV export to search and rank assets, compare up to four tickers, and download filtered results.'
+    'Built the entire dashboard frontend, including ticker search, asset filters, rankings, side-by-side comparison for up to four tickers, and filtered CSV downloads.',
+    'Integrated the frontend with the PySpark pipeline by loading the generated CSV summaries into the dashboard and packaging them with the site for GitHub Pages.'
   ],
-  tools:['Python','PySpark','CSV / Parquet','JavaScript','GitHub Pages'],
+  tools:['Python','PySpark','CSV / Parquet','HTML','CSS','JavaScript','GitHub Pages'],
   outcome:'The project documented a loader validation of 17.45 million input records. The dashboard displays precomputed historical results, with returns measured over each ticker’s observed date range.',
   repository:'https://github.com/AgoraNgelale/CS179-Project',
   demo:'https://agorangelale.github.io/CS179-Project/'
